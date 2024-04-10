@@ -3,7 +3,8 @@
 ### 변수 선언
 
 ```dart
-var name = 'John'; // 자료형 추론
+var name = 'John'; // var를 사용하여 명시적으로 타입을 지정하지 않고 변수를 선언할 수 있음.
+
 String name = 'John'; // 명시적으로 자료형 선언
 
 final age = 30; // 상수
